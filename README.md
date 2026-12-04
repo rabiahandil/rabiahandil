@@ -21,6 +21,7 @@ Bitlis Eren Üniversitesi'nde **Bilgisayar Mühendisliği** öğrencisiyim. Web 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -30,6 +31,7 @@ Bitlis Eren Üniversitesi'nde **Bilgisayar Mühendisliği** öğrencisiyim. Web 
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
+| [**KITTI Derinlik Tahmini**](https://github.com/rabiahandil/kitti-derinlik-tahmini) | Tek fotoğraftan piksel bazında mesafe tahmini; test MAE 2,95 m, baz çizgiye göre %45 daha iyi | PyTorch, U-Net, ResNet-34, Colab |
 | [**AuraLink – WebRTC P2P Görüntülü Sohbet**](https://github.com/rabiahandil/web-final-projemm) | Medya sunucusu olmadan uçtan uca P2P görüntülü görüşme, e-posta OTP doğrulama, ekran paylaşımı, veri kanalı sohbeti | WebRTC, Node.js, Socket.IO |
 | [**Task Master**](https://github.com/rabiahandil/hafta-4-web) | Sürükle-bırak destekli, karanlık modlu full-stack Kanban görev yöneticisi | React, Express, MongoDB |
 | [**GoLearn**](https://github.com/rabiahandil/web10.hafta) | Uzaktan eğitim platformu API'si: JWT, rol tabanlı yetki, quiz, WebSocket canlı sınıf, Swagger | Go, Gin, GORM, Docker |
